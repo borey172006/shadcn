@@ -1,4 +1,4 @@
-import PostCard from "@/app/components/PostCard";
+import PostCard from "@/components/PostCard";
 import { Button } from "@/lib/button";
 import { PostResponse } from "@/lib/post";
 import { Angry, BitcoinIcon } from "lucide-react";
